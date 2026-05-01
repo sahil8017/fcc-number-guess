@@ -25,6 +25,7 @@ TRIES=0
 
 echo "Guess the secret number between 1 and 1000:"
 # Random number generation
+# Start of game loop
 while true
 do
   read GUESS
